@@ -20,7 +20,7 @@ x⸑x
 - [AltoaX](https://altoax.com) - Enterprise ESG Accounting Platform
 - DockishOS - macOS Taskbar that Organizes Windows by Space
 - [Ditto](https://ditto.ai) - AI-Native Dating Platform for College Students
-- [Wonderkin](https://www.kindredlabs.ai) - macOS AI Desktop Companion
+- Wonderkin - macOS AI Desktop Companion
 - [Shibuyaaa](https://www.linkedin.com/company/shibuyaaa/about/) - Mobile Music Creation App
 - [Cascading AI](https://www.cascading.ai/company/company/) (YC23) - AI-native Loan Origination Platform
 - [Valkyrie A](https://www.linkedin.com/company/valkyriescience/about/)I - LLMs + Knowledge Graphs for the DoD
