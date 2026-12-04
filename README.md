@@ -14,11 +14,11 @@ x⸑x
 ## Other Projects, Startups, and Experiments
 
 - [8lee.ai](https://8lee.ai) - Personal Homepage
-- [OctoDoc](https://octodoc.org) - Document Signing for the Agentic Era
-- [Particular.ly](https://particular.ly) - Good Web Diagnostics
+- OctoDoc - Document Signing for the Agentic Era
+- Particular.ly - Good Web Diagnostics
 - [DeathNote](https://deathnote.ai) - Digital Legacy Management
 - [AltoaX](https://altoax.com) - Enterprise ESG Accounting Platform
-- [DockishOS](https://github.com/8bittts/dockishOS) - macOS Taskbar that Organizes Windows by Space
+- DockishOS - macOS Taskbar that Organizes Windows by Space
 - [Ditto](https://ditto.ai) - AI-Native Dating Platform for College Students
 - [Wonderkin](https://www.kindredlabs.ai) - macOS AI Desktop Companion
 - [Shibuyaaa](https://www.linkedin.com/company/shibuyaaa/about/) - Mobile Music Creation App
